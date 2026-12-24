@@ -1,0 +1,14 @@
+{
+    "name": "gboard_kb",
+    "description": "Gboard 14/18键中文布局实验",
+    "targets": [
+        {
+            "packageName": "com.google.android.inputmethod.latin",
+            "includeSubProcesses": false
+        }
+    ],
+    "stage": "DRAFT",
+    "enabled": true,
+    "createdAtMs": 1798043439938,
+    "updatedAtMs": 1798043439938
+}
